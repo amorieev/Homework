@@ -1,0 +1,249 @@
+.top {
+    background-color: #9077A0b3;
+    padding: 20px 25px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 30px;
+}
+
+body {
+    background-color: #D7CCDB;
+    margin: 0;
+}
+
+.top-link {
+    font-size: 20px;
+    color: #3F1F4F;
+    font-weight: bolder;
+    font-style: italic;
+    text-decoration: none;
+}
+
+.box {
+    width: 700px;
+    height: 80px;
+    background-color: #6D8E32;
+    display: flex;
+    text-align: left;
+    position: fixed;
+    left: -300px;
+    top: 770px;
+    border-radius: 90%;
+    position: fixed;
+}
+
+.box p {
+    color: #6D8E32;
+    position: fixed;
+    left: 395px;
+    top: 762px;
+    font-style: italic;
+    font-weight: bolder;
+    font-size: 29px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.box2 {
+    width: 700px;
+    height: 80px;
+    background-color: #466518;
+    display: flex;
+    text-align: left;
+    position: fixed;
+    left: -300px;
+    top: 820px;
+    border-radius: 90%;
+}
+
+.box2 p {
+    color: #466518;
+    position: fixed;
+    left: 395px;
+    top: 812px;
+    font-style: italic;
+    font-weight: bolder;
+    font-size: 28px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.boxtext {
+    width: 1599px;
+    height: 750px;
+    background-color: #9077A0b3;
+    display: flex;
+    text-align: left;
+    position: fixed;
+    left: 800px;
+    top: 185px;
+    box-sizing: border-box;
+    padding: 40px;
+    border-radius: 40%;
+}
+
+.boxtext p {
+    font-style: italic;
+    font-weight: bolder;
+    font-size: 27px;
+    text-align: justify;
+    line-height: 2;
+    position: fixed;
+    top: 360px;
+    color: #3F1F4F;
+}
+
+.title p {
+    position: fixed;
+    left: 1300px;
+    top: 200px;
+    font-weight: bolder;
+    text-decoration: none;
+    font-size: 60px;
+    color: #3F1F4F;
+
+}
+
+.Guide p {
+    color: white;
+    font-size: 60px;
+    font-weight: bold;
+    position: fixed;
+    font-style: italic;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.Guide2 p {
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    font-style: italic;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    position: fixed;
+    top: 150px;
+
+}
+
+.Matcha p {
+    color: white;
+    font-size: 23px;
+    font-weight: bold;
+    font-style: italic;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    position: fixed;
+    top: 190px;
+}
+
+.Matcha2 p {
+    color: white;
+    font-size: 23px;
+    font-weight: bold;
+    font-style: italic;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    position: fixed;
+    top: 220px;
+}
+
+.Matcha3 p {
+    color: white;
+    font-size: 23px;
+    font-weight: bold;
+    font-style: italic;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    position: fixed;
+    top: 250px;
+}
+
+.Matcha4 p {
+    color: white;
+    font-size: 23px;
+    font-weight: bold;
+    font-style: italic;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    position: fixed;
+    top: 280px;
+}
+
+.Matcha5 p {
+    color: white;
+    font-size: 23px;
+    font-weight: bold;
+    font-style: italic;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    position: fixed;
+    top: 310px;
+}
+
+.title5 p {
+    color: #3F1F4F;
+    font-size: 60px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    position: fixed;
+    font-weight: bold;
+    font-style: italic;
+    left: 0px;
+    top: 100px;
+    text-decoration: underline;
+
+}
+
+.title5 {
+    width: 1200px;
+    height: 850px;
+    background-color: #c0b0c9b3;
+    display: flex;
+    text-align: left;
+    position: fixed;
+    left: 0px;
+    top: 100px;
+    box-sizing: border-box;
+    padding: 40px;
+    border-radius: 0%;
+}
+
+.matchalist {
+    position: fixed;
+    left: 20px;
+    top: 230px;
+}
+
+
+.matchalist p {
+    color: #3F1F4F;
+    font-size: 30px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    font-style: italic;
+    margin-bottom: 20px;
+}
+
+.matchalist h1 {
+    color: #3F1F4F;
+    font-size: 30px;
+    font-weight: bold;
+    font-style: italic;
+    margin-bottom: 20px;
+}
+
+
+.matchalistfood {
+    position: fixed;
+    left: 20px;
+    top: 500px;
+}
+
+
+.matchalistfood p {
+    color: #3F1F4F;
+    font-size: 30px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    font-style: italic;
+    margin-bottom: 20px;
+}
+
+.matchalistfood h1 {
+    color: #3F1F4F;
+    font-size: 30px;
+    font-weight: bold;
+    font-style: italic;
+    margin-bottom: 20px;
+}
